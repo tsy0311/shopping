@@ -2,6 +2,7 @@
 const express = require('express');
 const router = express.Router();
 const Product = require('../models/Product');
+const requireWriteToken = require('../middleware/requireWriteToken');
 
 // Get all products
 router.get('/', async (req, res) => {
@@ -14,7 +15,7 @@ router.get('/', async (req, res) => {
 });
 
 // Create a new product
-router.post('/', async (req, res) => {
+router.post('/', requireWriteToken, async (req, res) => {
     const product = new Product({
         title: req.body.title,
         price: req.body.price,
