@@ -7,7 +7,7 @@ const categories = [
         image: "https://svgshare.com/i/yad.svg",
     },
     {
-        id: 3,
+        id: 2,
         name: "Smart Watch",
         image: "https://svgshare.com/i/y_e.svg",
     },
