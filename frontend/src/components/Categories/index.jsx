@@ -1,35 +1,41 @@
 import "./index.css";
+import mobileIcon from "../../images/categories/mobile.svg";
+import smartWatchIcon from "../../images/categories/smart-watch.svg";
+import tabletIcon from "../../images/categories/tablet.svg";
+import laptopIcon from "../../images/categories/laptop.svg";
+import earphonesIcon from "../../images/categories/earphones.svg";
+import mobileCoverIcon from "../../images/categories/mobile-cover.svg";
 
 const categories = [
     {
         id: 1,
         name: "Mobile",
-        image: "https://svgshare.com/i/yad.svg",
+        image: mobileIcon,
     },
     {
         id: 2,
         name: "Smart Watch",
-        image: "https://svgshare.com/i/y_e.svg",
+        image: smartWatchIcon,
     },
     {
         id: 3,
         name: "Tablet",
-        image: "https://svgshare.com/i/y_f.svg",
+        image: tabletIcon,
     },
     {
         id: 4,
         name: "Laptop",
-        image: "https://svgshare.com/i/ya7.svg",
+        image: laptopIcon,
     },
     {
         id: 5,
         name: "Earphones",
-        image: "https://svgshare.com/i/yZv.svg",
+        image: earphonesIcon,
     },
     {
         id: 6,
         name: "Mobile Cover",
-        image: "https://svgshare.com/i/yaL.svg",
+        image: mobileCoverIcon,
     },
 ]
 function Categories() {
